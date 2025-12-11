@@ -1,0 +1,12 @@
+# Backend
+/backend/target/
+/backend/*.log
+/backend/*.class
+/backend/application.properties
+
+# Frontend
+/frontend/node_modules/
+/frontend/build/
+
+# OS files
+.DS_Store
